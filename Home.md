@@ -1,3 +1,5 @@
 Welcome to the dotEnumerationTask wiki!
 
-run in jsPsych v7.2
+- Run in jsPsych v7.2
+
+- Citation will be available later this year. 
